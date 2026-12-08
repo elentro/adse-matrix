@@ -1,0 +1,12 @@
+source;target;kind;labels;motivation
+
+transfer-towing-power;towing;functional;energy;delivers-bollard-pull
+absorb-contact-loads;structure;functional;spatial;hull-absorbs-contact-loads
+connect-and-release-tugged-cargo;towing;functional;movement;handles-towline-connection
+towing;structure;functional;spatial;towing-loads-transferred-to-hull
+towing;towing-engine;functional;energy;part-of-towing
+towing;towing-winch;functional;movement;part-of-towing
+towing-engine;towing-winch;functional;energy-mechanical;drives-winch-drum
+towing-winch;hull;functional;spatial-alignment;winch-bolted-to-deck-structure
+towing-engine;engine-manufacturer;manufacture;supply;made-by-engine-manufacturer
+towing-winch;mechanical-engineering-firm;manufacture;supply;made-by-mechanical-firm

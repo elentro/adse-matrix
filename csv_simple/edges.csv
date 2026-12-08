@@ -1,0 +1,30 @@
+source;target;kind;labels;motivation
+towing;propel-vessel;allocation;;towing needs propulsion
+towing;transfer-towing-force;allocation;;Towing needs a towline connection
+dredging-support;propel-vessel;allocation;;The vessel must move to the work site
+dredging-support;loosen-seabed;allocation;;Core dredging task
+propel-vessel;generate-power;allocation;;Electric drive needs power
+propel-vessel;drive-motor;allocation;;Motor turns the shaft
+propel-vessel;propeller;allocation;;Propeller creates thrust
+generate-power;power-source;allocation;;Genset produces electricity
+generate-power;battery-pack;allocation;;Battery stores and delivers energy
+transfer-towing-force;towing-winch;allocation;;Winch holds and hauls the towline
+loosen-seabed;wid-pump;allocation;;Pump injects water into the seabed
+power-source;drive-motor;functional;Energy-Electrical;Generator supplies electrical power to the motor
+power-source;battery-pack;functional;Energy-Electrical;Generator charges the battery
+battery-pack;drive-motor;functional;Energy-Electrical;Battery buffers peak loads
+power-source;towing-winch;functional;Energy-Electrical;Power for the winch motor
+power-source;wid-pump;functional;Energy-Electrical;Power for the pump motor
+power-source;control-console;functional;Energy-Electrical;Power for the bridge electronics
+drive-motor;propeller;functional;Energy-Mechanical;Shaft torque to the propeller
+drive-motor;propeller;functional;Movement-Rotational;Motor rotates the propeller shaft
+drive-motor;propeller;physical;Spatial-Alignment;Motor and propeller must be on one shaft line
+power-source;battery-pack;physical;Spatial-Proximity;Placed close together in the engine room
+control-console;drive-motor;functional;Information-Control;Speed and direction setpoint
+drive-motor;control-console;functional;Information-Status;RPM and motor temperature feedback
+control-console;towing-winch;functional;Information-Control;Haul and pay-out commands
+towing-winch;control-console;functional;Information-Status;Line tension and length paid out
+control-console;wid-pump;functional;Information-Control;Start/stop and pressure setpoint
+wid-pump;control-console;functional;Information-Status;Pump pressure and flow feedback
+battery-pack;control-console;functional;Information-Status;State of charge
+power-source;control-console;functional;Information-Status;Generator load and alarms

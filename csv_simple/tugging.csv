@@ -1,0 +1,10 @@
+name;kind;parent
+
+transfer-towing-power;function;
+absorb-contact-loads;function;
+connect-and-release-tugged-cargo;function;
+
+towing;system;
+
+towing-engine;component;
+towing-winch;component;
